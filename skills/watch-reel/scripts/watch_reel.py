@@ -24,7 +24,7 @@ import sys
 import time
 from pathlib import Path
 
-VERSION = "0.1.0"
+VERSION = "0.1.1"
 REQUIREMENTS = ["yt-dlp", "faster-whisper", "imageio-ffmpeg"]
 HOME = Path(os.environ.get("WATCH_REEL_HOME") or Path.home() / ".cache" / "watch-reel")
 VENV = HOME / "venv"
@@ -326,7 +326,9 @@ def process(args) -> int:
 
     stamp = time.strftime("%Y%m%d-%H%M%S")
     name = slug(local.stem if is_local else re.sub(r"^https?://(www\.)?", "", source))
-    workdir = Path(args.out).expanduser() if args.out else RUNS / f"{stamp}-{name}"
+    # resolve(): print absolute paths even for a relative --out; image readers and
+    # file-sending tools need them.
+    workdir = (Path(args.out).expanduser() if args.out else RUNS / f"{stamp}-{name}").resolve()
     workdir.mkdir(parents=True, exist_ok=True)
 
     if is_local:

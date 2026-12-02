@@ -1,7 +1,7 @@
 {
   "name": "watch-reel",
   "description": "Let Claude watch Instagram reels, TikToks, YouTube Shorts and X videos: transcript + key frames, a short brief, and safe installs of the skills and tools they mention.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": {
     "name": "SamerELKhazen"
   },
