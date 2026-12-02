@@ -1,0 +1,15 @@
+{
+  "name": "watch-reel",
+  "description": "watch-reel: let Claude Code watch short videos (Instagram, TikTok, YouTube Shorts, X) and act on them.",
+  "owner": {
+    "name": "SamerELKhazen"
+  },
+  "plugins": [
+    {
+      "name": "watch-reel",
+      "source": "./",
+      "description": "Let Claude watch Instagram reels, TikToks, YouTube Shorts and X videos: transcript + key frames, a short brief, and safe installs of the skills and tools they mention.",
+      "skills": ["./skills/watch-reel"]
+    }
+  ]
+}

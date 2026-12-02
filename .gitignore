@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+runs/
+*.mp4
+*.webm
+*.mov
+cookies*.txt
+.DS_Store
+.impeccable/
